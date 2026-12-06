@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>반려동물의 건강 기록: 투약, 식사, 체중 등 | PetPill</title>
-<meta name="description" content="투약, 식사, 체중 측정, 배변, 호흡수, 할 일, 병원 방문을 탭 한 번으로 기록하세요. 사진이 있는 일기, 배변 훈련 알림, 결과지에서 바로 추가하는 혈액 검사까지.">
+<meta name="description" content="투약, 식사, 체중 측정, 배변, 호흡수, 혈압, 할 일, 병원 방문을 탭 한 번으로 기록하세요. 사진이 있는 일기, 배변 훈련 알림, 결과지에서 바로 추가하는 혈액 검사까지.">
 <meta name="apple-itunes-app" content="app-id=6760020801">
 <meta name="theme-color" content="#456af7">
 <link rel="icon" href="../../favicon-32.png" sizes="32x32">
@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://petpillapp.com/ko/health-record/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="반려동물의 건강 기록을 한곳에 | PetPill">
-<meta property="og:description" content="투약, 식사, 일기, 체중, 배변 훈련, 호흡수, 혈액 검사, 할 일, 병원 방문을 한곳에.">
+<meta property="og:description" content="투약, 식사, 일기, 체중, 배변 훈련, 호흡수, 혈압, 혈액 검사, 할 일, 병원 방문을 한곳에.">
 <meta property="og:image" content="https://petpillapp.com/assets/img/og.png">
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script src="../../assets/js/count.js" defer></script>
@@ -86,7 +86,7 @@
     <div class="hero-copy">
       <span class="eyebrow">건강 기록</span>
       <h1 class="display"><span class="box">건강 기록을</span><span class="line">한곳에</span></h1>
-      <p class="lead">투약, 식사, 일기, 체중 측정, 배변, 호흡수, 혈액 검사, 할 일, 병원 방문. 탭 한 번으로 기록하고, 한곳에 모아, 수의사가 물으면 바로 보여 줘요.</p>
+      <p class="lead">투약, 식사, 일기, 체중 측정, 배변, 호흡수, 혈압, 혈액 검사, 할 일, 병원 방문. 탭 한 번으로 기록하고, 한곳에 모아, 수의사가 물으면 바로 보여 줘요.</p>
       <div class="cta-row">
         <a class="badge-link" href="https://apps.apple.com/app/id6760020801"><img src="../../assets/badges/app-store-black-ko.svg" alt="App Store에서 다운로드" width="162" height="54"></a>
         <span class="cta-note">무료로 다운로드. Pro를 7일간 무료로 체험해 보세요.</span>
@@ -143,8 +143,10 @@
       <h2 class="h2">모든 투약, <span class="accent">누가 줬는지까지.</span></h2>
       <p class="lead">알약, 물약, 주사, 츄어블, 바르는 약, 백신까지, 어떤 일정이든.</p>
       <ul class="ticks">
-        <li>매일, 며칠마다, 정한 요일에, 매달, 또는 한 번만</li>
-        <li>하루 최대 네 번, 각각 알림과 함께</li>
+        <li>매일, 며칠마다, 정한 요일에, 매달, 한 번만, 또는 필요 시</li>
+        <li>하루 최대 여섯 번, 각각 알림과 함께</li>
+        <li>예정된 용량 변경: 몇 주에 걸쳐 줄이는 용량도 그날부터 새 용량으로 보여 주고 알려 줘요</li>
+        <li>필요 시 약은 정해진 시각 없이: 마지막 투약을 보여 주고, 정한 간격보다 이르거나 하루 횟수를 넘으면 경고해요</li>
         <li>준 시각, 다른 양, 메모를 기록해요</li>
         <li>놓친 투약은 무슨 일이 있었는지 기록할 때까지 기록에 남아요</li>
       </ul>
@@ -324,7 +326,7 @@
       <h2 class="h2" style="margin-top:18px">작은 변화도 <span class="accent">제때 알아채요.</span></h2>
       <p class="lead">체중과 배변은 가장 먼저 변하는 경우가 많아요. 일주일에 몇 번의 탭이면 변화가 보여요.</p>
     </div>
-    <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))">
+    <div class="cards four">
       <div class="card">
         <span class="pro pro-chip">PRO</span>
         <div class="tile">⚖️</div>
@@ -352,6 +354,15 @@
         <p>심장이나 폐 약을 먹는 반려동물을 위해. 30초나 60초 동안 숨 쉴 때마다 탭하면 PetPill이 호흡수를 계산해, 직접 정한 기준값과 그래프로 비교해요. 조언은 하지 않아요.</p>
         <div class="mini" aria-hidden="true">
           <svg class="spark" viewBox="0 0 300 70"><rect x="0" y="34" width="300" height="18" fill="#5856d6" opacity=".12"/><line x1="0" y1="14" x2="300" y2="14" stroke="#ef8a00" stroke-dasharray="6 6" stroke-width="2"/><path d="M4 44 L 40 40 L 80 46 L 120 42 L 160 38 L 200 44 L 240 40 L 296 36" fill="none" stroke="#5856d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="296" cy="36" r="5" fill="#5856d6"/></svg>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pro pro-chip">PRO</span>
+        <div class="tile">🫀</div>
+        <h3>혈압</h3>
+        <p>강아지와 고양이를 위해. 동물병원이나 집 혈압계의 수치를, 맥박이 있으면 함께 입력하세요. 모든 측정값을 기준값과 비교하고, 최대 세 가지 약과 함께 그래프로 그려요.</p>
+        <div class="mini" aria-hidden="true">
+          <svg class="spark" viewBox="0 0 300 70"><line x1="0" y1="14" x2="300" y2="14" stroke="#ef8a00" stroke-dasharray="6 6" stroke-width="2"/><line x1="118" y1="4" x2="118" y2="66" stroke="#8a90a0" stroke-dasharray="4 4" stroke-width="2"/><g stroke="#af52de" stroke-width="6" stroke-linecap="round"><line x1="34" y1="10" x2="34" y2="40"/><line x1="86" y1="18" x2="86" y2="44"/><line x1="160" y1="26" x2="160" y2="52"/><line x1="216" y1="30" x2="216" y2="54"/><line x1="272" y1="32" x2="272" y2="56"/></g><circle cx="34" cy="10" r="5.5" fill="#af52de"/><circle cx="86" cy="18" r="5.5" fill="#af52de"/><circle cx="160" cy="26" r="5" fill="#fff" stroke="#af52de" stroke-width="3"/><circle cx="216" cy="30" r="5.5" fill="#af52de"/><circle cx="272" cy="32" r="5" fill="#fff" stroke="#af52de" stroke-width="3"/></svg>
         </div>
       </div>
     </div>
