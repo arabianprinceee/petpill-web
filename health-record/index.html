@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your Pet's Health Record: Doses, Meals, Weight and More | PetPill</title>
-<meta name="description" content="Log doses, meals, weigh-ins, toilet trips, breathing rate, chores and vet visits in a tap. Keep a diary with photos, get potty training reminders, and add blood tests from the lab's report.">
+<meta name="description" content="Log doses, meals, weigh-ins, toilet trips, breathing rate, blood pressure, chores and vet visits in a tap. Keep a diary with photos, get potty training reminders, and add blood tests from the lab's report.">
 <meta name="apple-itunes-app" content="app-id=6760020801">
 <meta name="theme-color" content="#456af7">
 <link rel="icon" href="../favicon-32.png" sizes="32x32">
@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://petpillapp.com/health-record/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Your pet's whole health record | PetPill">
-<meta property="og:description" content="Doses, meals, a diary, weight, potty training, breathing rate, blood tests, chores and vet visits, in one place.">
+<meta property="og:description" content="Doses, meals, a diary, weight, potty training, breathing rate, blood pressure, blood tests, chores and vet visits, in one place.">
 <meta property="og:image" content="https://petpillapp.com/assets/img/og.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script src="../assets/js/count.js" defer></script>
@@ -86,7 +86,7 @@
     <div class="hero-copy">
       <span class="eyebrow">Health record</span>
       <h1 class="display"><span class="box">Their whole</span><span class="line">health record</span></h1>
-      <p class="lead">Doses, meals, diary notes, weigh-ins, toilet trips, breathing rate, blood tests, chores and vet visits. Logged in a tap, kept in one place, ready when the vet asks.</p>
+      <p class="lead">Doses, meals, diary notes, weigh-ins, toilet trips, breathing rate, blood pressure, blood tests, chores and vet visits. Logged in a tap, kept in one place, ready when the vet asks.</p>
       <div class="cta-row">
         <a class="badge-link" href="https://apps.apple.com/app/id6760020801"><img src="../assets/badges/app-store-black-en.svg" alt="Download on the App Store" width="162" height="54"></a>
         <span class="cta-note">Free to download. Try Pro free for 7 days.</span>
@@ -143,8 +143,10 @@
       <h2 class="h2">Every dose, <span class="accent">and who gave it.</span></h2>
       <p class="lead">Pills, liquids, injections, chewables, topical treatments and vaccines, on any schedule.</p>
       <ul class="ticks">
-        <li>Every day, every few days, on chosen weekdays, monthly, or just once</li>
-        <li>Up to four times a day, each with its own reminder</li>
+        <li>Every day, every few days, on chosen weekdays, monthly, just once, or as needed</li>
+        <li>Up to six times a day, each with its own reminder</li>
+        <li>Planned dose changes, like a dose that steps down over a few weeks: from each day, the new dose is the one shown and reminded</li>
+        <li>As needed, with no set times: the last dose, and a warning when one comes sooner than the wait you set or past your count for the day</li>
         <li>Record the time it was given, a different amount, and a note</li>
         <li>A missed dose stays visible in History until you say what happened</li>
       </ul>
@@ -324,7 +326,7 @@
       <h2 class="h2" style="margin-top:18px">Small changes, <span class="accent">seen in time.</span></h2>
       <p class="lead">Weight and toilet habits are often the first thing to change. A few taps a week make the change visible.</p>
     </div>
-    <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))">
+    <div class="cards four">
       <div class="card">
         <span class="pro pro-chip">PRO</span>
         <div class="tile">⚖️</div>
@@ -356,6 +358,15 @@
         <p>For a pet on heart or lung medication. Tap with each breath for 30 or 60 seconds and PetPill works out the rate, charted against the threshold you set. It never gives advice.</p>
         <div class="mini" aria-hidden="true">
           <svg class="spark" viewBox="0 0 300 70"><rect x="0" y="34" width="300" height="18" fill="#5856d6" opacity=".12"/><line x1="0" y1="14" x2="300" y2="14" stroke="#ef8a00" stroke-dasharray="6 6" stroke-width="2"/><path d="M4 44 L 40 40 L 80 46 L 120 42 L 160 38 L 200 44 L 240 40 L 296 36" fill="none" stroke="#5856d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="296" cy="36" r="5" fill="#5856d6"/></svg>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pro pro-chip">PRO</span>
+        <div class="tile">🫀</div>
+        <h3>Blood pressure</h3>
+        <p>For a dog or a cat. Type in the numbers from the vet or a home monitor, with the pulse if you have it. Each reading is charted against your threshold, beside up to three medicines.</p>
+        <div class="mini" aria-hidden="true">
+          <svg class="spark" viewBox="0 0 300 70"><line x1="0" y1="14" x2="300" y2="14" stroke="#ef8a00" stroke-dasharray="6 6" stroke-width="2"/><line x1="118" y1="4" x2="118" y2="66" stroke="#8a90a0" stroke-dasharray="4 4" stroke-width="2"/><g stroke="#af52de" stroke-width="6" stroke-linecap="round"><line x1="34" y1="10" x2="34" y2="40"/><line x1="86" y1="18" x2="86" y2="44"/><line x1="160" y1="26" x2="160" y2="52"/><line x1="216" y1="30" x2="216" y2="54"/><line x1="272" y1="32" x2="272" y2="56"/></g><circle cx="34" cy="10" r="5.5" fill="#af52de"/><circle cx="86" cy="18" r="5.5" fill="#af52de"/><circle cx="160" cy="26" r="5" fill="#fff" stroke="#af52de" stroke-width="3"/><circle cx="216" cy="30" r="5.5" fill="#af52de"/><circle cx="272" cy="32" r="5" fill="#fff" stroke="#af52de" stroke-width="3"/></svg>
         </div>
       </div>
     </div>

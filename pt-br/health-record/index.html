@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>O histórico de saúde do seu pet: doses, refeições, peso e mais | PetPill</title>
-<meta name="description" content="Registre doses, refeições, pesagens, idas ao banheiro, frequência respiratória, tarefas e consultas com um toque. Mantenha um diário com fotos, receba lembretes no adestramento sanitário e adicione exames de sangue a partir do laudo do laboratório.">
+<meta name="description" content="Registre doses, refeições, pesagens, idas ao banheiro, frequência respiratória, pressão arterial, tarefas e consultas com um toque. Mantenha um diário com fotos, receba lembretes no adestramento sanitário e adicione exames de sangue a partir do laudo do laboratório.">
 <meta name="apple-itunes-app" content="app-id=6760020801">
 <meta name="theme-color" content="#456af7">
 <link rel="icon" href="../../favicon-32.png" sizes="32x32">
@@ -24,7 +24,7 @@
 <meta property="og:url" content="https://petpillapp.com/pt-br/health-record/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Todo o histórico de saúde do seu pet | PetPill">
-<meta property="og:description" content="Doses, refeições, diário, peso, adestramento sanitário, frequência respiratória, exames de sangue, tarefas e consultas, em um só lugar.">
+<meta property="og:description" content="Doses, refeições, diário, peso, adestramento sanitário, frequência respiratória, pressão arterial, exames de sangue, tarefas e consultas, em um só lugar.">
 <meta property="og:image" content="https://petpillapp.com/assets/img/og.png">
 <link rel="stylesheet" href="../../assets/css/site.css">
 <script src="../../assets/js/count.js" defer></script>
@@ -86,7 +86,7 @@
     <div class="hero-copy">
       <span class="eyebrow">Histórico de saúde</span>
       <h1 class="display"><span class="box">Todo o</span><span class="line">histórico de saúde</span></h1>
-      <p class="lead">Doses, refeições, anotações do diário, pesagens, idas ao banheiro, frequência respiratória, exames de sangue, tarefas e consultas. Registrados com um toque, guardados em um lugar, prontos quando o veterinário perguntar.</p>
+      <p class="lead">Doses, refeições, anotações do diário, pesagens, idas ao banheiro, frequência respiratória, pressão arterial, exames de sangue, tarefas e consultas. Registrados com um toque, guardados em um lugar, prontos quando o veterinário perguntar.</p>
       <div class="cta-row">
         <a class="badge-link" href="https://apps.apple.com/app/id6760020801"><img src="../../assets/badges/app-store-black-pt-br.svg" alt="Baixar na App Store" width="162" height="54"></a>
         <span class="cta-note">Baixe grátis. Teste o Pro grátis por 7 dias.</span>
@@ -143,8 +143,10 @@
       <h2 class="h2">Cada dose, <span class="accent">e quem deu.</span></h2>
       <p class="lead">Comprimidos, líquidos, injeções, mastigáveis, tratamentos tópicos e vacinas, em qualquer frequência.</p>
       <ul class="ticks">
-        <li>Todo dia, a cada alguns dias, em dias da semana escolhidos, todo mês ou apenas uma vez</li>
-        <li>Até quatro vezes por dia, cada uma com o seu lembrete</li>
+        <li>Todo dia, a cada alguns dias, em dias da semana escolhidos, todo mês, apenas uma vez ou se necessário</li>
+        <li>Até seis vezes por dia, cada uma com o seu lembrete</li>
+        <li>Mudanças de dose planejadas, como uma dose que diminui ao longo de algumas semanas: a partir de cada data, a nova dose é a que aparece e é lembrada</li>
+        <li>Se necessário, sem horários fixos: a última dose, e um aviso se uma vier antes do intervalo que você definiu ou passar do seu número por dia</li>
         <li>Registre a hora em que foi dado, uma quantidade diferente e uma anotação</li>
         <li>Uma dose perdida continua visível no histórico até você dizer o que aconteceu</li>
       </ul>
@@ -324,7 +326,7 @@
       <h2 class="h2" style="margin-top:18px">Pequenas mudanças, <span class="accent">vistas a tempo.</span></h2>
       <p class="lead">O peso e as idas ao banheiro costumam mudar primeiro. Alguns toques por semana deixam a mudança visível.</p>
     </div>
-    <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))">
+    <div class="cards four">
       <div class="card">
         <span class="pro pro-chip">PRO</span>
         <div class="tile">⚖️</div>
@@ -352,6 +354,15 @@
         <p>Para pets que tomam remédio para o coração ou os pulmões. Toque a cada respiração por 30 ou 60 segundos e o PetPill calcula a frequência, num gráfico com o limite que você define. Ele nunca dá conselhos.</p>
         <div class="mini" aria-hidden="true">
           <svg class="spark" viewBox="0 0 300 70"><rect x="0" y="34" width="300" height="18" fill="#5856d6" opacity=".12"/><line x1="0" y1="14" x2="300" y2="14" stroke="#ef8a00" stroke-dasharray="6 6" stroke-width="2"/><path d="M4 44 L 40 40 L 80 46 L 120 42 L 160 38 L 200 44 L 240 40 L 296 36" fill="none" stroke="#5856d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="296" cy="36" r="5" fill="#5856d6"/></svg>
+        </div>
+      </div>
+      <div class="card">
+        <span class="pro pro-chip">PRO</span>
+        <div class="tile">🫀</div>
+        <h3>Pressão arterial</h3>
+        <p>Para cachorros e gatos. Digite os valores do veterinário ou de um aparelho em casa, com o pulso se tiver. Cada medição aparece no gráfico contra o seu limite, ao lado de até três remédios.</p>
+        <div class="mini" aria-hidden="true">
+          <svg class="spark" viewBox="0 0 300 70"><line x1="0" y1="14" x2="300" y2="14" stroke="#ef8a00" stroke-dasharray="6 6" stroke-width="2"/><line x1="118" y1="4" x2="118" y2="66" stroke="#8a90a0" stroke-dasharray="4 4" stroke-width="2"/><g stroke="#af52de" stroke-width="6" stroke-linecap="round"><line x1="34" y1="10" x2="34" y2="40"/><line x1="86" y1="18" x2="86" y2="44"/><line x1="160" y1="26" x2="160" y2="52"/><line x1="216" y1="30" x2="216" y2="54"/><line x1="272" y1="32" x2="272" y2="56"/></g><circle cx="34" cy="10" r="5.5" fill="#af52de"/><circle cx="86" cy="18" r="5.5" fill="#af52de"/><circle cx="160" cy="26" r="5" fill="#fff" stroke="#af52de" stroke-width="3"/><circle cx="216" cy="30" r="5.5" fill="#af52de"/><circle cx="272" cy="32" r="5" fill="#fff" stroke="#af52de" stroke-width="3"/></svg>
         </div>
       </div>
     </div>
